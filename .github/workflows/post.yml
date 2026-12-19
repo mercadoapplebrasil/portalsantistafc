@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "40 12 * * *"
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: "Escrever um post mesmo sem notícia nova (teste)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -20,6 +25,7 @@ jobs:
       - name: escreve o post do dia
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCAR: ${{ inputs.forcar && '1' || '' }}
         run: python3 tools/post.py
       - name: publica se mudou
         run: |
