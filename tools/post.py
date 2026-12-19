@@ -201,7 +201,7 @@ def html_fontes(post):
 
 def html_post(post):
     pars = "\n".join(f"<p>{e(x)}</p>" for x in post["paragrafos"])
-    return (f'<article class="card"><span class="tag">{e(post["tag"])}</span>\n<h3>{e(post["titulo"])}</h3>\n{OUVIR}\n{pars}\n{html_fontes(post)}</article>')
+    return (f'<article class="card" id="post"><span class="tag">{e(post["tag"])}</span>\n<h3>{e(post["titulo"])}</h3>\n{OUVIR}\n{pars}\n{html_fontes(post)}</article>')
 
 
 def html_arquivo(antigos):
