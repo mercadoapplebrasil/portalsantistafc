@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal Santista FC · beta</title>
+<meta name="claude:search" content="Versão beta do Portal Santista FC, um blog de torcedor com um post por dia sobre o Santos, escrito por IA a partir de notícias com fonte. Página clara, de leitura no celular, com o post do dia, as datas que vêm aí e a explicação de como o blog funciona.">
+<meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20role%3D%22img%22%20aria-label%3D%22Portal%20Santista%20FC%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23111%22/%3E%3Crect%20x%3D%227.5%22%20y%3D%220%22%20width%3D%224.6%22%20height%3D%2232%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%2219.9%22%20y%3D%220%22%20width%3D%224.6%22%20height%3D%2232%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2230.5%22%20height%3D%2230.5%22%20rx%3D%226.3%22%20fill%3D%22none%22%20stroke%3D%22%23111%22%20stroke-width%3D%221.5%22/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,900;1,9..144,900&display=swap">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f6f6f4;--card:#fff;--tx:#15171a;--ap:#5b6068;--ln:#e4e5e2;--ac:#111111;--acF:#ececea;--r:16px}
+body{font-family:Inter,-apple-system,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;-webkit-text-size-adjust:100%}
+a{color:var(--ac)}main{max-width:680px;margin:0 auto;padding:0 16px 48px}
+.topo{position:sticky;top:0;z-index:5;background:rgba(246,246,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.topo div{max-width:680px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:10px}
+.topo svg{width:30px;height:30px;flex:none}.topo b{font-size:17px;font-weight:800;letter-spacing:-.01em}.topo span.h{margin-left:auto;font-size:13px;color:var(--ap);font-variant-numeric:tabular-nums}
+.beta{font-size:10.5px;font-weight:800;letter-spacing:.08em;background:var(--ac);color:#fff;border-radius:99px;padding:3px 8px}
+h1{font-size:30px;line-height:1.12;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+h2{font-size:20px;letter-spacing:-.015em;font-weight:800;margin:34px 0 12px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:var(--r);padding:18px}
+.sub{color:var(--ap);font-size:14.5px}.tag{display:inline-block;font-size:11.5px;font-weight:700;color:var(--ac);background:var(--acF);border-radius:99px;padding:3px 10px}
+.rod{margin-top:40px;padding-top:18px;border-top:1px solid var(--ln);font-size:13px;color:var(--ap)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;border:0;background:var(--ac);color:#fff;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.bt.sec{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.capa{padding:30px 0 8px}.capa .sub{margin-top:10px}
+article.card{margin-top:18px;padding:22px 20px}article h3{font-size:24px;line-height:1.18;letter-spacing:-.02em;font-weight:800;margin:10px 0 12px;text-wrap:balance}
+article p{margin:0 0 14px;font-size:17px;line-height:1.62}article h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--ap);margin:20px 0 8px}
+.fontes li{list-style:none;padding:9px 0;border-top:1px solid var(--ln);font-size:14.5px}.fontes a{font-weight:600}
+.lista li{list-style:none;display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--ln)}.lista li:first-child{border-top:0}
+.lista time{flex:none;width:56px;font-weight:800;font-variant-numeric:tabular-nums}.lista small{display:block;color:var(--ap);font-size:13.5px}
+.vazio{color:var(--ap);font-size:15px}.ouvir{display:flex;gap:8px;margin:2px 0 16px}.ouvir button{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--tx);background:var(--tx);color:var(--bg);font:inherit;font-family:Inter,sans-serif;font-weight:700;font-size:15px;cursor:pointer}
+.ouvirAviso{font-family:Inter,sans-serif!important;font-size:14px!important;line-height:1.4!important;background:#fdf0cf;color:#5c3d00;border-radius:10px;padding:10px 12px;margin:-6px 0 16px!important}.ouvirAviso::first-letter{float:none!important;font-size:inherit!important;padding:0!important;font-weight:inherit!important}
+.ouvir #ouvirVel{background:transparent;color:var(--tx);min-width:56px;padding:0 10px}article p.lendo{background:linear-gradient(transparent 60%,rgba(242,169,0,.35) 0)}:root{--bg:#faf8f3;--card:#fffdf8;--tx:#111;--ap:#57534a;--ln:#d9d4c7;--r:4px}
+.topo{background:rgba(250,248,243,.94);border-bottom:3px double #111}.topo b{font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:900;font-style:italic;letter-spacing:-.02em}
+.beta{background:#111;border-radius:3px}.tag{border-radius:3px;background:#111;color:#fff;text-transform:uppercase;letter-spacing:.08em;font-size:10.5px}
+h1,h2,article h3{font-family:Fraunces,Georgia,serif;font-weight:900;letter-spacing:-.025em}h1{font-size:34px;line-height:1.06}
+h2{font-size:22px;border-top:3px solid #111;padding-top:10px}
+article.card{border:0;border-top:1px solid #111;border-bottom:1px solid #111;background:transparent;padding:22px 0}article h3{font-size:29px;line-height:1.1}
+article p{font-family:Fraunces,Georgia,serif;font-size:18px;line-height:1.6}
+article p:first-of-type::first-letter{float:left;font-size:64px;line-height:.82;font-weight:900;padding:6px 8px 0 0}
+.lista time{font-family:Fraunces,Georgia,serif;font-size:18px;font-weight:900}a{color:#111;text-decoration-thickness:2px;text-underline-offset:3px}</style></head><body>
+<header class="topo"><div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Portal Santista FC"><rect width="32" height="32" rx="7" fill="#111"/><rect x="7.5" y="0" width="4.6" height="32" fill="#fff"/><rect x="19.9" y="0" width="4.6" height="32" fill="#fff"/><rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.3" fill="none" stroke="#111" stroke-width="1.5"/></svg><b>Portal Santista</b><span class="beta">BETA</span><span class="h" id="hora"></span></div></header>
+<main>
+<section class="capa"><span class="tag">Post do dia · sexta, 18/12/2026</span>
+<h1 style="margin-top:12px">Um post por dia sobre o Santos. Só isso, bem feito.</h1>
+<p class="sub">Blog de torcedor, escrito por inteligência artificial a partir de notícias com fonte. Não é site oficial do clube.</p></section>
+
+<article class="card"><span class="tag">Elenco e Libertadores</span>
+<h3>Cebolinha fica até 2029, e o caminho da Libertadores já tem nome: Everton, do Chile</h3>
+<div class="ouvir" id="ouvirBox" hidden><button type="button" id="ouvir" aria-live="polite">▶ Ouvir o post</button><button type="button" id="ouvirVel" aria-label="Velocidade da leitura">1x</button></div><div class="ouvirAviso" id="ouvirAviso" hidden>O áudio não tocou aqui. Tire o iPhone do modo silencioso (chave lateral) e aumente o volume. Se continuar mudo, abra esta página no Safari.</div>
+<p>A semana do Santos fecha com uma certeza e algumas contas em aberto. A certeza é Everton Cebolinha. O clube anunciou na noite de quinta a renovação do camisa 7 por mais três temporadas, até dezembro de 2029, informa a Gazeta Esportiva. O Grêmio também queria o atacante, que fechou o Brasileirão com três gols na goleada de 4x0 sobre o Botafogo.</p>
+<p>Fora de campo, o sorteio da Conmebol definiu o primeiro adversário de 2027 na Libertadores: o Everton, do Chile, na segunda fase preliminar. A ida é em 17 de fevereiro, no Chile, e a volta em 24 de fevereiro. Quem passar ainda joga a terceira fase, que vale vaga nos grupos, segundo a TMC e o Lance.</p>
+<p>As contas em aberto são duas. A primeira é o elenco: oito contratos acabavam em dezembro e, depois de Cebolinha, seguem sem definição Coutinho, Gabigol e Arthur. Segundo o Terra, o novo CEO conversou direto com o pai de Neymar sobre a situação de Coutinho, e a renovação em discussão seria de seis meses a um ano, com salário menor.</p>
+<p>A segunda é o caixa. De acordo com o Lance, o clube ainda deve aos jogadores o salário em carteira de novembro, o 13º e as férias, e a ideia é quitar tudo antes da virada do ano.</p>
+<p>Em janeiro a bola volta a rolar longe da Vila Belmiro, que troca o gramado até fevereiro. O Santos vistoriou o estádio Primeiro de Maio, em São Bernardo, para receber o Guarani na estreia do Paulistão, em 10 de janeiro, e espera o aval da FPF, conta A Tribuna.</p>
+<h4>Fontes deste post</h4>
+<ul class="fontes">
+<li><a href="https://www.gazetaesportiva.com/times/santos/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029/">Gazeta Esportiva</a> · renovação de Cebolinha</li>
+<li><a href="https://tmc.com.br/esporte/santos-athletico-adversario-fase-preliminar-libertadores/">TMC</a> e <a href="https://www.lance.com.br/santos/santos-conhece-datas-da-pre-libertadores-de-2027-e-aguarda-sorteio-dos-adversarios.html">Lance</a> · Libertadores</li>
+<li><a href="https://www.terra.com.br/esportes/santos/santos-neymar-pai-intervem-nas-tratativas-com-philippe-coutinho,2f40355c6e683e13809b9d6e63fa0540sj6wfsq8.html">Terra</a> · conversa sobre Coutinho</li>
+<li><a href="https://lance.com.br/santos/santos-convive-com-atraso-nos-pagamentos-aos-jogadores-saiba-mais.html">Lance</a> · salários em atraso</li>
+<li><a href="https://www.atribuna.com.br/esportes/santos-fc/santos-vistoria-estadio-primeiro-de-maio-que-pode-sediar-estreia-no-paulist-o-1.540475">A Tribuna</a> · estádio da estreia no Paulistão</li>
+</ul></article>
+
+<h2>Vem aí</h2>
+<div class="card"><ul class="lista">
+<li><time>03/01</time><span><b>Estreia na Copinha</b><small>Sub-20 x Olímpica de Itabaiana, 19h, em Araras</small></span></li>
+<li><time>10/01</time><span><b>Estreia no Paulistão</b><small>Santos x Guarani · estádio a confirmar pela FPF</small></span></li>
+<li><time>17/02</time><span><b>Libertadores, ida</b><small>Everton x Santos, no Chile</small></span></li>
+<li><time>24/02</time><span><b>Libertadores, volta</b><small>Santos x Everton</small></span></li>
+</ul></div>
+
+<h2>Posts anteriores</h2>
+<div class="card"><p class="vazio">O arquivo começa hoje. A cada dia entra um post novo aqui, do mais recente para o mais antigo.</p></div>
+
+<h2>Como este blog funciona</h2>
+<div class="card"><p>Todo dia uma inteligência artificial lê as notícias do Santos em veículos conhecidos (Gazeta Esportiva, Lance, ge, A Tribuna, Terra, UOL e outros) e escreve um post só, com as próprias palavras. Cada informação leva o nome de quem publicou e o link. O que não tem fonte não entra.</p>
+<p style="margin-top:10px">Para as notícias em tempo real, a casa é o <a href="https://goldopeixe.com.br/">Gol do Peixe</a>.</p></div>
+<p class="rod">Portal Santista FC · versão beta de 18/12/2026 · blog de torcedor, sem vínculo com o Santos FC.</p>
+</main>
+<script>function hora(){var e=document.getElementById('hora');if(!e)return;try{e.textContent='Brasília '+new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit'});}catch(x){}}hora();setInterval(hora,20000);
+(function(){var S=window.speechSynthesis,box=document.getElementById('ouvirBox');if(!S||!window.SpeechSynthesisUtterance||!box)return;box.hidden=false;
+var bt=document.getElementById('ouvir'),bv=document.getElementById('ouvirVel'),art=box.closest('article'),vels=[1,1.25,1.5,0.85],vi=0,estado='parado',fila=[],i=0,tocou=false,av=document.getElementById('ouvirAviso');
+function aviso(m){if(av)av.hidden=!m}
+function vigia(){aviso(false);setTimeout(function(){if(!tocou){fim();aviso(true)}},3500)}
+function partes(){return [art.querySelector('h3')].concat([].slice.call(art.querySelectorAll('p:not(.ouvirAviso)')))}
+function voz(){var v=S.getVoices().filter(function(x){return /^pt[-_]BR/i.test(x.lang)});return v.filter(function(x){return x.localService})[0]||v[0]||null}
+function marca(el){partes().forEach(function(p){p.classList.remove('lendo')});if(el&&el.tagName==='P')el.classList.add('lendo')}
+function rot(){bt.textContent=estado==='lendo'?'❚❚ Pausar':estado==='pausado'?'▶ Continuar':'▶ Ouvir o post'}
+function fim(){estado='parado';i=0;marca(null);rot()}
+function fala(){if(i>=fila.length){fim();return}var el=fila[i],u=new SpeechSynthesisUtterance(el.textContent);u.lang='pt-BR';var v=voz();if(v)u.voice=v;u.rate=vels[vi];
+ u.onstart=function(){tocou=true;aviso(false)};u.onend=function(){tocou=true;if(estado==='lendo'){i++;fala()}};u.onerror=function(e){if(e.error!=='interrupted'&&e.error!=='canceled'){fim();if(!tocou)aviso(true)}};marca(el);S.speak(u)}
+bt.addEventListener('click',function(){try{if(estado==='parado'){if(S.speaking||S.pending)S.cancel();fila=partes();i=0;tocou=false;estado='lendo';fala();vigia()}else if(estado==='lendo'){estado='pausado';S.cancel()}else{estado='lendo';fala()}}catch(e){fim();aviso(true)}rot()});
+bv.addEventListener('click',function(){vi=(vi+1)%vels.length;bv.textContent=String(vels[vi]).replace('.',',')+'x';if(estado==='lendo'){S.cancel();setTimeout(function(){if(estado==='lendo')fala()},80)}});
+addEventListener('pagehide',function(){try{S.cancel()}catch(e){}});try{S.getVoices()}catch(e){}})();</script>
+</body></html>
