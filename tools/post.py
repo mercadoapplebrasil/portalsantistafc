@@ -136,7 +136,7 @@ def pede_post(itens, ultimo):
                 '"paragrafos": ["parágrafo 1", "parágrafo 2", "..."], "usadas": [números das notícias que você usou]}')
     if os.environ.get("RESPOSTA_ARQUIVO"):
         return open(os.environ["RESPOSTA_ARQUIVO"], encoding="utf-8").read()
-    corpo = json.dumps({"model": CFG.get("modelo", "claude-sonnet-5-5"), "max_tokens": 2000,
+    corpo = json.dumps({"model": CFG.get("modelo", "claude-sonnet-5-5"), "max_tokens": 4000,
                         "system": CFG["instrucoes"], "messages": [{"role": "user", "content": usuario}]}).encode("utf-8")
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, method="POST",
                                  headers={"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"],
@@ -145,7 +145,11 @@ def pede_post(itens, ultimo):
         r = json.loads(urllib.request.urlopen(req, timeout=120).read())
     except urllib.error.HTTPError as err:
         raise SystemExit(f"post: a API respondeu {err.code}: {err.read().decode('utf-8', 'replace')[:300]}")
-    return "".join(b.get("text", "") for b in r.get("content", []) if b.get("type") == "text")
+    texto_resp = "".join(b.get("text", "") for b in r.get("content", []) if b.get("type") == "text")
+    if "{" not in texto_resp:
+        tipos = [b.get("type") for b in r.get("content", [])]
+        print(f"diagnóstico: modelo={r.get('model')} stop_reason={r.get('stop_reason')} blocos={tipos} uso={r.get('usage')} texto={texto_resp[:300]!r}")
+    return texto_resp
 
 
 def confere(bruto, itens):
