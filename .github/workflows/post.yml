@@ -1,0 +1,32 @@
+# Post do dia: todo dia às 9h40 (depois da atualização do Gol do Peixe), horário de Brasília.
+# Lê as notícias já conferidas do site-fonte, pede o texto à API da Anthropic e publica. Ver tools/post.py.
+# Precisa do segredo ANTHROPIC_API_KEY (Settings › Secrets and variables › Actions). Sem ele, só atualiza a agenda.
+name: Post do dia
+on:
+  schedule:
+    - cron: "40 12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: post-do-dia
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: escreve o post do dia
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 tools/post.py
+      - name: publica se mudou
+        run: |
+          if git diff --quiet; then echo "nada mudou"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html posts.json
+          git commit -m "Post do dia $(TZ=America/Sao_Paulo date +%d/%m)"
+          git pull --rebase -q
+          git push
