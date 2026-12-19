@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-19",
+  "tag": "Posse de Teixeira",
+  "titulo": "Teixeira toma posse na terça, e o Santos já tem datas da pré-Libertadores",
+  "paragrafos": [
+   "O fim de semana abre com a Vila olhando para a terça-feira. O Conselho Deliberativo dá posse a Teixeira como presidente no dia 22, na Vila, informa a Gazeta Esportiva. O mesmo veículo conta que as contas do terceiro trimestre saem na véspera, ou seja, na segunda. A cerimônia e os números chegam quase juntos.",
+   "O calendário da pré-Libertadores também está definido. Segundo a Gazeta Esportiva, a Conmebol marcou a ida contra o Everton para 16 de fevereiro, em Viña del Mar. A volta será em 23 de fevereiro, na Vila. Os dois jogos começam às 21h30, de acordo com a Gazeta Esportiva.",
+   "Dentro do clube, a pauta financeira segue aberta. Segundo o Lance, o Santos ainda deve aos jogadores o salário em carteira de novembro, além do 13º e das férias. O Lance acrescenta que a ideia é quitar tudo antes de 2027.",
+   "No elenco, o assunto é Coutinho. O Terra informa que o novo CEO falou direto com o pai do meia, o Neymar Pai. Ainda de acordo com o Terra, a renovação seria de seis meses a um ano, com salário menor. O que o Terra descreve, por enquanto, é uma conversa.",
+   "Por fim, uma notícia boa fora das quatro linhas. A Gazeta Esportiva conta que o clube renovou com dez ex-jogadores do projeto Ídolos Eternos e incluiu Dema, João Paulo e Juary, este em homenagem póstuma. Com isso, o grupo passa a ter 13 nomes, segundo a Gazeta Esportiva."
+  ],
+  "fontes": [
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+    "assunto": "Pré-Libertadores com data e hora"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-contas-terceiro-trimestre-2026-posse-marcelo-teixeira/",
+    "assunto": "Teixeira toma posse na terça"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-neymar-pai-intervem-nas-tratativas-com-philippe-coutinho,2f40355c6e683e13809b9d6e63fa0540sj6wfsq8.html",
+    "assunto": "Neymar Pai entra na conversa com Coutinho"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://lance.com.br/santos/santos-convive-com-atraso-nos-pagamentos-aos-jogadores-saiba-mais.html",
+    "assunto": "Salários de novembro em atraso"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-amplia-projeto-idolos-eternos-e-renova-com-dez-ex-jogadores/",
+    "assunto": "Ídolos Eternos ganha reforços"
+   }
+  ],
+  "impressao": "417ecdfc45c7aacf"
+ },
+ {
   "data": "2026-12-18",
   "tag": "Elenco e Libertadores",
   "titulo": "Cebolinha fica até 2029, e o caminho da Libertadores já tem nome: Everton, do Chile",
