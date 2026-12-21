@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-21",
+  "tag": "Dívida e posse",
+  "titulo": "Dívida do Santos passa de R$ 1,2 bilhão às vésperas da posse de Teixeira",
+  "paragrafos": [
+   "A dívida do Santos ultrapassou R$ 1,2 bilhão, e o endividamento do clube segue em alta, segundo A Tribuna. O mesmo veículo informa que o Conselho Fiscal divulga nesta segunda o balanço do 3º trimestre. É o assunto mais pesado do dia para quem acompanha a vida fora de campo.",
+   "O momento é sensível porque o clube troca de comando. A Gazeta Esportiva conta que o Conselho Deliberativo dá posse ao presidente Teixeira em 22/12, na Vila. De acordo com a Gazeta Esportiva, as contas do 3º trimestre saem na véspera. Isso significa que o novo mandato começa com o balanço já na mesa.",
+   "No mercado, a Itatiaia traz uma fala de Neymar sobre o futuro. Conforme a Itatiaia, o camisa 10 deixou a renovação com a diretoria e disse à TNT Sports que a decisão cabe ao presidente e ao CEO. Na mesma conversa, ainda segundo a Itatiaia, ele comentou a possível volta de Ganso, que está terminando o contrato com o Fluminense.",
+   "Outro nome que segue no radar é o do lateral Palmieri. A Gazeta Esportiva informa que já existe acerto com o jogador e que falta apenas o Olympique liberá-lo sem custo. A Gazeta Esportiva lembra ainda que o elenco se reapresenta em 28/12, quando a nova temporada começa de fato.",
+   "Já o calendário da pré-Libertadores está fechado. Segundo a Gazeta Esportiva, a Conmebol marcou a partida de ida contra o Everton para 16/02, em Viña del Mar. A volta será em 23/02, na Vila. A Gazeta Esportiva diz que os dois jogos começam às 21h30."
+  ],
+  "fontes": [
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/divida-do-santos-passa-de-r-1-2-bilh-o-balanco-financeiro-sera-apresentado-ao-conselho-deliberativo-1.540967",
+    "assunto": "Dívida passa de R$ 1,2 bilhão"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/neymar-fala-sobre-possivel-retorno-de-ganso-ao-santos-e-abre-o-jogo-sobre-renovacao/",
+    "assunto": "Neymar deixa renovação com a diretoria"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-mercado-da-bola-reforcos-cuca-2027/",
+    "assunto": "Palmieri espera liberação"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/libertadores-2027-datas-horarios-jogos-santos-athletico-pr/",
+    "assunto": "Pré-Libertadores com data e hora"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-contas-terceiro-trimestre-2026-posse-marcelo-teixeira/",
+    "assunto": "Teixeira toma posse na terça"
+   }
+  ],
+  "impressao": "0bb6e5aa0cc07ef8"
+ },
+ {
   "data": "2026-12-20",
   "tag": "Brasileirão 2027 e Palmieri",
   "titulo": "Santos conhece a estreia no Brasileirão de 2027 e espera a liberação de Palmieri",
