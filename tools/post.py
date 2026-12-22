@@ -11,6 +11,11 @@ O que faz, em ordem:
 4. Confere o que voltou (tamanho, formato, nada de link ou HTML no texto) e grava em posts.json.
 5. Remonta os blocos do index.html entre os marcadores DATA, POST, AGENDA e ARQUIVO.
 
+POST EXTRA (só tipo "goldopeixe", com "extras_desde" no config.json): quando o Gol do Peixe registra uma contratação ou
+renovação OFICIAL (lista AUTO:GESTAO de lá), sai um post extra só sobre o anúncio, além do post do dia. Um por anúncio,
+um por rodada. O post extra leva "extra": true e "oficial": "<nome>|<tipo>|<data>" no posts.json, para não repetir.
+O post do dia só sai das 9h em diante (horário de Brasília), porque o robô agora roda várias vezes por dia.
+
 Os links de fonte nunca vêm do modelo: ele só diz quais notícias da lista usou, e o link é o da lista.
 Uso: python3 tools/post.py            (rotina do dia)
      python3 tools/post.py --montar   (só remonta o index.html a partir do posts.json)
@@ -33,6 +38,7 @@ ARQ_POSTS = os.path.join(RAIZ, "posts.json")
 ARQ_INDEX = os.path.join(RAIZ, "index.html")
 BR = dt.timezone(dt.timedelta(hours=-3))
 HOJE = dt.date.fromisoformat(os.environ["HOJE"]) if os.environ.get("HOJE") else dt.datetime.now(BR).date()
+HORA = int(os.environ["HORA"]) if os.environ.get("HORA") else dt.datetime.now(BR).hour
 DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 e = html.escape
 
@@ -86,6 +92,66 @@ def le_goldopeixe(pagina):
     return itens, agenda
 
 
+def le_gestao(pagina):
+    """Contratações e renovações oficiais registradas no Gol do Peixe (bloco AUTO:GESTAO). Lista vazia se não der para ler."""
+    m = re.search(r"<!-- ?AUTO:GESTAO:INICIO ?-->.*?<script[^>]*>(.*?)</script>.*?<!-- ?AUTO:GESTAO:FIM ?-->", pagina, re.S)
+    if not m:
+        return []
+    try:
+        bruto = json.loads(m.group(1))
+    except ValueError:
+        return []
+    saida = []
+    for g in bruto:
+        f = g.get("fonte") or {}
+        if (isinstance(g.get("nome"), str) and g.get("tipo") in ("renovou", "chegou") and re.fullmatch(r"\d{4}-\d\d-\d\d", str(g.get("data", "")))
+                and str(f.get("u", "")).startswith("https://") and f.get("v")):
+            saida.append({"nome": g["nome"].strip(), "funcao": str(g.get("funcao", "")).strip(), "tipo": g["tipo"], "ate": str(g.get("ate", "")).strip(),
+                          "data": g["data"], "url": f["u"], "veiculo": str(f["v"]).strip()})
+    return sorted(saida, key=lambda g: g["data"])
+
+
+def chave_oficial(g):
+    return f'{g["nome"]}|{g["tipo"]}|{g["data"]}'
+
+
+def frase_oficial(g, com_data=True):
+    d = dt.date.fromisoformat(g["data"])
+    o_que = "renovou contrato com o Santos" if g["tipo"] == "renovou" else "foi anunciado como reforço do Santos"
+    t = f'{g["nome"]}' + (f' ({g["funcao"].lower()})' if g["funcao"] else "") + f" {o_que}"
+    if g["ate"]:
+        t += f', com vínculo até {g["ate"]}'
+    if com_data:
+        t += f". O anúncio oficial foi em {d.day:02d}/{d.month:02d}/{d.year}"
+    return t + "."
+
+
+def itens_extra(g, gestao, noticias):
+    """Lista de fatos do post extra: 1 = o anúncio; depois as notícias que citam o nome; por fim os outros anúncios da gestão."""
+    d = dt.date.fromisoformat(g["data"])
+    itens = [{"quando": f"{d.day:02d}/{d.month:02d}", "titulo": f'ANÚNCIO OFICIAL: {g["nome"]} ' + ("renova" if g["tipo"] == "renovou" else "é contratado"),
+              "resumo": frase_oficial(g), "url": g["url"], "veiculo": g["veiculo"]}]
+    nomes = [w.lower() for w in re.findall(r"\w+", g["nome"]) if len(w) > 3]
+    for it in noticias:
+        alvo = (it["titulo"] + " " + it["resumo"]).lower()
+        if any(re.search(r"\b%s\b" % re.escape(n), alvo) for n in nomes):
+            itens.append(it)
+    for o in gestao:
+        if o is not g and o["data"] <= g["data"]:
+            do = dt.date.fromisoformat(o["data"])
+            itens.append({"quando": f"{do.day:02d}/{do.month:02d}", "titulo": "Outro anúncio oficial da mesma gestão (contexto)",
+                          "resumo": frase_oficial(o), "url": o["url"], "veiculo": o["veiculo"]})
+    return itens[:9]
+
+
+EXTRA_REGRAS = ("\n\nATENÇÃO: este é um POST EXTRA, publicado além do post do dia, só por causa de um anúncio oficial do clube. "
+                "A notícia 1 é o anúncio e é o assunto do post: comece por ela e diga com clareza quem, o quê e até quando. "
+                "Nas notícias marcadas como anúncio oficial, a data informada é a data do anúncio e pode ser citada. "
+                "As outras notícias são só contexto: use o que ajudar, sem mudar de assunto. "
+                "Tamanho deste post extra, no lugar do tamanho pedido acima: 2 a 3 parágrafos e de 90 a 170 palavras no total. "
+                "A notícia 1 tem de estar na lista \"usadas\".")
+
+
 def lista_js(pagina, nome):
     m = re.search(r"\b%s\s*=\s*\[(.*?)\n\s*\];" % nome, pagina, re.S)
     if not m:
@@ -116,7 +182,7 @@ def le_folhinha(pagina):
 
 # ---------------------------------------------------------------- API
 
-def pede_post(itens, ultimo):
+def pede_post(itens, ultimo, extra=False):
     linhas = []
     for i, it in enumerate(itens, 1):
         partes = [f"{i}. (registrada no site-fonte em {it['quando']})"]
@@ -139,7 +205,7 @@ def pede_post(itens, ultimo):
     if os.environ.get("RESPOSTA_ARQUIVO"):
         return open(os.environ["RESPOSTA_ARQUIVO"], encoding="utf-8").read()
     corpo = json.dumps({"model": CFG.get("modelo", "claude-sonnet-5-5"), "max_tokens": 4000,
-                        "system": CFG["instrucoes"], "messages": [{"role": "user", "content": usuario}]}).encode("utf-8")
+                        "system": CFG["instrucoes"] + (EXTRA_REGRAS if extra else ""), "messages": [{"role": "user", "content": usuario}]}).encode("utf-8")
     req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=corpo, method="POST",
                                  headers={"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"],
                                           "anthropic-version": "2023-06-01"})
@@ -154,7 +220,7 @@ def pede_post(itens, ultimo):
     return texto_resp
 
 
-def confere(bruto, itens):
+def confere(bruto, itens, extra=False):
     """Devolve o post pronto ou levanta ValueError dizendo o que está errado."""
     a, b = bruto.find("{"), bruto.rfind("}")
     if a < 0 or b < a:
@@ -165,16 +231,19 @@ def confere(bruto, itens):
         raise ValueError("tag fora do tamanho")
     if not (isinstance(titulo, str) and 15 <= len(titulo.strip()) <= 130):
         raise ValueError("título fora do tamanho")
-    if not (isinstance(pars, list) and 3 <= len(pars) <= 6 and all(isinstance(x, str) and 60 <= len(x.strip()) <= 900 for x in pars)):
-        raise ValueError("parágrafos fora do formato (3 a 6, de 60 a 900 caracteres)")
+    pmin, pmax, wmin, wmax = (2, 4, 70, 260) if extra else (3, 6, 120, 480)
+    if not (isinstance(pars, list) and pmin <= len(pars) <= pmax and all(isinstance(x, str) and 60 <= len(x.strip()) <= 900 for x in pars)):
+        raise ValueError(f"parágrafos fora do formato ({pmin} a {pmax}, de 60 a 900 caracteres)")
     palavras = sum(len(x.split()) for x in pars)
-    if not 120 <= palavras <= 480:
-        raise ValueError(f"post com {palavras} palavras (esperado de 120 a 480)")
+    if not wmin <= palavras <= wmax:
+        raise ValueError(f"post com {palavras} palavras (esperado de {wmin} a {wmax})")
     tudo = " ".join([tag, titulo] + pars)
     if re.search(r"https?://|www\.|<|>|\{|\}", tudo):
         raise ValueError("o texto trouxe link, HTML ou chaves")
     if not (isinstance(usadas, list) and usadas and all(isinstance(n, int) and 1 <= n <= len(itens) for n in usadas)):
         raise ValueError("lista de notícias usadas inválida")
+    if extra and 1 not in usadas:
+        raise ValueError("o post extra não usou o anúncio oficial (notícia 1)")
     fontes, vistos = [], set()
     for n in sorted(set(usadas)):
         it = itens[n - 1]
@@ -217,7 +286,7 @@ def html_arquivo(antigos):
     for p in antigos[: CFG.get("arquivo_max", 30)]:
         d = dt.date.fromisoformat(p["data"])
         pars = "".join(f"<p>{e(x)}</p>" for x in p["paragrafos"])
-        blocos.append(f'<details class="card antigo"><summary><time>{d.day:02d}/{d.month:02d}</time><span>{e(p["titulo"])}</span></summary>{pars}{html_fontes(p)}</details>')
+        blocos.append(f'<details class="card antigo"><summary><time>{d.day:02d}/{d.month:02d}</time><span>{"<b>Extra</b> · " if p.get("extra") else ""}{e(p["titulo"])}</span></summary>{pars}{html_fontes(p)}</details>')
     return "\n".join(blocos)
 
 
@@ -235,7 +304,8 @@ def html_agenda(agenda):
 def monta(posts, agenda=None):
     pagina = open(ARQ_INDEX, encoding="utf-8").read()
     atual = posts[0]
-    pagina = troca(pagina, "DATA", f'<span class="tag">Post do dia · {e(data_longa(atual["data"]))}</span>')
+    rotulo = "Post extra · anúncio oficial" if atual.get("extra") else "Post do dia"
+    pagina = troca(pagina, "DATA", f'<span class="tag">{rotulo} · {e(data_longa(atual["data"]))}</span>')
     pagina = troca(pagina, "POST", html_post(atual))
     pagina = troca(pagina, "ARQUIVO", html_arquivo(posts[1:]))
     if agenda is not None:
@@ -257,37 +327,77 @@ def main():
     itens, agenda = (le_goldopeixe if CFG["tipo"] == "goldopeixe" else le_folhinha)(pagina)
     print(f"fonte lida: {len(itens)} notícias, {len(agenda)} datas")
     marca = impressao(itens)
+    tem_chave = bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("RESPOSTA_ARQUIVO") or os.environ.get("RESPOSTA_EXTRA_ARQUIVO"))
+    if not tem_chave:
+        aviso("Post não escrito: falta o segredo ANTHROPIC_API_KEY em Settings › Secrets and variables › Actions.")
+        print("sem post novo: falta o segredo ANTHROPIC_API_KEY no repositório")
+        monta(posts, agenda)
+        return
+    novos, falha = 0, None
+
+    # 1) post do dia (uma vez por dia, das 9h em diante)
+    do_dia = [p for p in posts if not p.get("extra")]
     motivo = None
     if not itens:
         motivo = "a fonte não tem notícia nova na janela"
-    elif posts and posts[0]["data"] == HOJE.isoformat() and not os.environ.get("FORCAR"):
+    elif do_dia and do_dia[0]["data"] == HOJE.isoformat() and not os.environ.get("FORCAR"):
         motivo = "o post de hoje já saiu"
-    elif posts and posts[0].get("impressao") == marca and not os.environ.get("FORCAR"):
-        motivo = "as notícias da fonte são as mesmas do último post"
-    elif not os.environ.get("ANTHROPIC_API_KEY") and not os.environ.get("RESPOSTA_ARQUIVO"):
-        motivo = "falta o segredo ANTHROPIC_API_KEY no repositório"
-        aviso("Post do dia não escrito: falta o segredo ANTHROPIC_API_KEY em Settings › Secrets and variables › Actions.")
+    elif HORA < 9 and not os.environ.get("FORCAR"):
+        motivo = "ainda não são 9h em Brasília"
+    elif do_dia and do_dia[0].get("impressao") == marca and not os.environ.get("FORCAR"):
+        motivo = "as notícias da fonte são as mesmas do último post do dia"
     if motivo:
-        print("sem post novo:", motivo)
-        monta(posts, agenda)
-        return
-    post, erro = None, None
-    for tentativa in (1, 2):
-        try:
-            post = confere(pede_post(itens, posts[0] if posts else None), itens)
-            break
-        except ValueError as err:
-            erro = str(err)
-            print(f"tentativa {tentativa}: resposta recusada ({erro})")
-    if not post:
-        monta(posts, agenda)
-        raise SystemExit(f"post: a resposta da API não passou na conferência ({erro}); nada foi publicado")
-    post["impressao"] = marca
-    posts.insert(0, post)
-    json.dump(posts[: CFG.get("guarda_max", 120)], open(ARQ_POSTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    monta(posts, agenda)
-    print("post novo:", post["titulo"])
+        print("sem post do dia:", motivo)
+    else:
+        post, erro = None, None
+        for tentativa in (1, 2):
+            try:
+                post = confere(pede_post(itens, posts[0] if posts else None), itens)
+                break
+            except ValueError as err:
+                erro = str(err)
+                print(f"tentativa {tentativa}: resposta recusada ({erro})")
+        if post:
+            post["impressao"] = marca
+            posts.insert(0, post)
+            novos += 1
+            print("post do dia:", post["titulo"])
+        else:
+            falha = f"post do dia: a resposta da API não passou na conferência ({erro})"
 
+    # 2) post extra: contratação ou renovação oficial ainda sem post (uma por rodada, a mais antiga primeiro)
+    if CFG["tipo"] == "goldopeixe" and CFG.get("extras_desde"):
+        gestao = le_gestao(pagina)
+        feitos = {p.get("oficial") for p in posts if p.get("oficial")}
+        pend = [g for g in gestao if g["data"] >= CFG["extras_desde"] and chave_oficial(g) not in feitos]
+        print(f"anúncios oficiais na fonte: {len(gestao)}; sem post extra: {len(pend)}")
+        if pend:
+            g = pend[0]
+            lista = itens_extra(g, gestao, itens)
+            post, erro = None, None
+            for tentativa in (1, 2):
+                try:
+                    bruto = (open(os.environ["RESPOSTA_EXTRA_ARQUIVO"], encoding="utf-8").read() if os.environ.get("RESPOSTA_EXTRA_ARQUIVO")
+                             else pede_post(lista, posts[0] if posts else None, extra=True))
+                    post = confere(bruto, lista, extra=True)
+                    break
+                except ValueError as err:
+                    erro = str(err)
+                    print(f"extra, tentativa {tentativa}: resposta recusada ({erro})")
+            if post:
+                post["extra"] = True
+                post["oficial"] = chave_oficial(g)
+                posts.insert(0, post)
+                novos += 1
+                print("post extra:", post["titulo"])
+            else:
+                falha = f"post extra de {g['nome']}: a resposta da API não passou na conferência ({erro})"
+
+    if novos:
+        json.dump(posts[: CFG.get("guarda_max", 120)], open(ARQ_POSTS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    monta(posts, agenda)
+    if falha:
+        raise SystemExit("post: " + falha + "; esse post não foi publicado")
 
 if __name__ == "__main__":
     main()
