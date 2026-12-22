@@ -130,7 +130,8 @@ def itens_extra(g, gestao, noticias):
     """Lista de fatos do post extra: 1 = o anúncio; depois as notícias que citam o nome; por fim os outros anúncios da gestão."""
     d = dt.date.fromisoformat(g["data"])
     itens = [{"quando": f"{d.day:02d}/{d.month:02d}", "titulo": f'ANÚNCIO OFICIAL: {g["nome"]} ' + ("renova" if g["tipo"] == "renovou" else "é contratado"),
-              "resumo": frase_oficial(g), "url": g["url"], "veiculo": g["veiculo"]}]
+              "resumo": frase_oficial(g), "url": g["url"], "veiculo": g["veiculo"],
+              "assunto": f'{g["nome"]}: anúncio ' + ("da renovação" if g["tipo"] == "renovou" else "da contratação")}]
     nomes = [w.lower() for w in re.findall(r"\w+", g["nome"]) if len(w) > 3]
     for it in noticias:
         alvo = (it["titulo"] + " " + it["resumo"]).lower()
@@ -140,7 +141,8 @@ def itens_extra(g, gestao, noticias):
         if o is not g and o["data"] <= g["data"]:
             do = dt.date.fromisoformat(o["data"])
             itens.append({"quando": f"{do.day:02d}/{do.month:02d}", "titulo": "Outro anúncio oficial da mesma gestão (contexto)",
-                          "resumo": frase_oficial(o), "url": o["url"], "veiculo": o["veiculo"]})
+                          "resumo": frase_oficial(o), "url": o["url"], "veiculo": o["veiculo"],
+                          "assunto": f'{o["nome"]} ' + ("renovou" if o["tipo"] == "renovou" else "chegou") + f" em {do.day:02d}/{do.month:02d}"})
     return itens[:9]
 
 
@@ -249,7 +251,7 @@ def confere(bruto, itens, extra=False):
         it = itens[n - 1]
         if it["url"] and it["url"] not in vistos:
             vistos.add(it["url"])
-            fontes.append({"nome": it["veiculo"], "url": it["url"], "assunto": it["titulo"]})
+            fontes.append({"nome": it["veiculo"], "url": it["url"], "assunto": it.get("assunto") or it["titulo"]})
     return {"data": HOJE.isoformat(), "tag": tag.strip(), "titulo": titulo.strip(), "paragrafos": [x.strip() for x in pars], "fontes": fontes}
 
 
