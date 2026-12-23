@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-23",
+  "tag": "Posse de Teixeira",
+  "titulo": "Teixeira começa novo mandato e cobra um Santos que se sustente sozinho",
+  "paragrafos": [
+   "O Santos fecha 2026 com a política em primeiro plano. Segundo a Gazeta Esportiva, Teixeira tomou posse para o mandato de 2027 a 2029 em sessão do Conselho na Vila, ao lado do vice Fernando Bonavides. No discurso, de acordo com a Gazeta Esportiva, o presidente cobrou um clube que se sustente sozinho.",
+   "A Gazeta Esportiva informa que Akaoui foi reeleito presidente do Conselho por 127 votos a 49. Os números das contas também estão na pauta. Ainda segundo a Gazeta Esportiva, o Conselho Fiscal apontou déficit de R$ 185,5 milhões no terceiro trimestre, e a dívida passou de R$ 1,3 bilhão. O órgão pede um plano de reequilíbrio.",
+   "No elenco, a TMC conta que o clube registrou na CBF a renovação do volante Arão. Segundo a TMC, o novo vínculo estava previsto em contrato e passou a valer depois de o jogador bater metas. A TMC lembra que o Santos ainda não fez nenhum anúncio oficial sobre o assunto.",
+   "O calendário também começa a tomar forma. A Gazeta Esportiva diz que a CBF divulgou a tabela básica do Brasileirão de 2027, com estreia santista fora de casa, contra o Athletico-PR, em 27 ou 28 de janeiro. Ainda de acordo com a Gazeta Esportiva, o primeiro clássico será diante do Palmeiras, em casa, na sexta rodada.",
+   "Por fim, a base. A Gazeta Esportiva lembra que sete crias subiram ao profissional e estrearam em 2026: Gustavinho, João Ananias, João Alencar, Davizinho, Rafael Gonzaga, Nadson Juan e Samuel Pierri. Segundo o veículo, Gustavinho foi quem mais entrou em campo entre eles, com 36 partidas no ano."
+  ],
+  "fontes": [
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "assunto": "Teixeira toma posse para 2027-2029"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-deficit-terceiro-trimestre-2026-divida-13-bilhao/",
+    "assunto": "Rombo de R$ 185 mi no trimestre"
+   },
+   {
+    "nome": "TMC",
+    "url": "https://tmc.com.br/esporte/santos-registra-renovacao-de-willian-arao/",
+    "assunto": "Arão tem renovação no BID"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/campeonatos/brasileiro-serie-a/cbf-tabela-brasileirao-2027-jogos-datas-confrontos/",
+    "assunto": "Brasileirão começa em Curitiba"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-sete-jovens-da-base-estrearam-no-profissional-em-2026/",
+    "assunto": "Sete crias estrearam em 2026"
+   }
+  ],
+  "impressao": "ca333d3134680fe2"
+ },
+ {
   "data": "2026-12-22",
   "tag": "Renovação de Neymar",
   "titulo": "Santos oficializa a renovação de Neymar até dezembro de 2027",
