@@ -1,5 +1,84 @@
 [
  {
+  "data": "2026-12-24",
+  "tag": "Renovação de Arthur",
+  "titulo": "Santos oficializa renovação do volante Arthur até dezembro de 2028",
+  "paragrafos": [
+   "O Santos anunciou oficialmente a renovação do volante Arthur. De acordo com a Itatiaia, o novo contrato vai até dezembro de 2028, e o clube fez o anúncio em 23/12/2026.",
+   "Arthur entra numa sequência de renovações da atual gestão. A ESPN informa que o técnico Cuca estendeu o vínculo até dezembro de 2027, com anúncio em 14/12/2026. Já a Gazeta Esportiva conta que Everton Cebolinha ficou até dezembro de 2029, anunciado em 17/12/2026.",
+   "O Terra registra que Neymar também renovou até dezembro de 2027, em anúncio feito em 21/12/2026. Com o caso de Arthur, são quatro renovações oficializadas em menos de duas semanas."
+  ],
+  "fontes": [
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-anuncia-renovacao-de-arthur-saiba-detalhes/",
+    "assunto": "Arthur: anúncio da renovação"
+   },
+   {
+    "nome": "ESPN",
+    "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17640437/santos-renovacao-cuca-contrato-detalhes",
+    "assunto": "Cuca renovou em 14/12"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-anuncia-renovacao-de-contrato-com-everton-cebolinha-ate-2029/",
+    "assunto": "Everton Cebolinha renovou em 17/12"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/neymar-renova-com-o-santos-por-mais-uma-temporada-e-fica-ate-o-fim-de-2027,5f243c2ed6c47bc04cd78f27c7469ef85d2jltcd.html",
+    "assunto": "Neymar renovou em 21/12"
+   }
+  ],
+  "extra": true,
+  "oficial": "Arthur|renovou|2026-12-23"
+ },
+ {
+  "data": "2026-12-24",
+  "tag": "Renovações de contrato",
+  "titulo": "Arthur renova até 2028 e Santos segue ajustando contratos para 2027",
+  "paragrafos": [
+   "O Santos fecha o ano com o grupo de 2027 ganhando forma. Segundo a Itatiaia, o volante Arthur renovou contrato até o fim de 2028, e o vínculo anterior terminava em dezembro. Ainda de acordo com a Itatiaia, ele soma 11 jogos desde que chegou ao clube e vai disputar a Libertadores.",
+   "Outra permanência é a de Neymar. O Terra informa que o Santos anunciou a renovação do camisa 10 até 31 de dezembro de 2027, o que o mantém na Libertadores pelo clube no ano que vem. Já a TMC conta que o clube registrou no BID da CBF a renovação de Arão, prevista em contrato depois de o volante bater metas. Segundo a TMC, o Santos ainda não fez anúncio oficial sobre o caso.",
+   "No calendário, a Itatiaia diz que o time estreia no Paulistão contra o Guarani, em 10 de janeiro, às 16h, no Martins Pereira, em São José. A Vila não receberá o jogo porque vai trocar o gramado, conforme a Itatiaia. O mesmo veículo informa que a pré-temporada será em Atibaia.",
+   "A base também teve espaço no ano. A Gazeta Esportiva lembra que sete crias estrearam no profissional em 2026: Gustavinho, João Ananias, João Alencar, Davizinho, Rafael Gonzaga, Nadson Juan e Samuel Pierri. Segundo a Gazeta Esportiva, Gustavinho foi quem mais atuou entre eles, com 36 partidas.",
+   "Na política, a Gazeta Esportiva registra um detalhe da sessão do Conselho que deu posse a Teixeira: Akaoui foi reeleito presidente do órgão por 127 votos a 49. Com contratos ajustados e a data da estreia definida, a atenção do torcedor se volta agora para janeiro."
+  ],
+  "fontes": [
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-anuncia-renovacao-de-arthur-saiba-detalhes/",
+    "assunto": "Arthur renova até o fim de 2028"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/neymar-renova-com-o-santos-por-mais-uma-temporada-e-fica-ate-o-fim-de-2027,5f243c2ed6c47bc04cd78f27c7469ef85d2jltcd.html",
+    "assunto": "Neymar renova até o fim de 2027"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-define-palco-de-estreia-no-paulista-e-local-de-pre-temporada/",
+    "assunto": "Estreia no Paulistão será em São José"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "assunto": "Teixeira toma posse para 2027-2029"
+   },
+   {
+    "nome": "TMC",
+    "url": "https://tmc.com.br/esporte/santos-registra-renovacao-de-willian-arao/",
+    "assunto": "Arão tem renovação no BID"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-sete-jovens-da-base-estrearam-no-profissional-em-2026/",
+    "assunto": "Sete crias estrearam em 2026"
+   }
+  ],
+  "impressao": "861107aed021929d"
+ },
+ {
   "data": "2026-12-23",
   "tag": "Posse de Teixeira",
   "titulo": "Teixeira começa novo mandato e cobra um Santos que se sustente sozinho",
