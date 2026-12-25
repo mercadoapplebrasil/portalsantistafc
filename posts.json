@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-25",
+  "tag": "Anresf e transfer ban",
+  "titulo": "Santos perde na Anresf e corre risco de mais dois transfer bans",
+  "paragrafos": [
+   "A notícia mais pesada do dia vem fora de campo. Segundo o Lance, o Santos foi derrotado por unanimidade na Anresf em duas cobranças: a do Cuiabá, ligada a Joaquim, e a do Coritiba, ligada a JP Chermont. Somadas, as dívidas passam de R$ 19 milhões.",
+   "Ainda de acordo com o Lance, o clube tem 10 dias úteis, contados a partir da notificação, para pagar. Se isso não acontecer, o Santos pode receber mais dois transfer bans. Eles se juntariam aos quatro que já estão em vigor.",
+   "Na política do clube, a Gazeta Esportiva informa que Teixeira tomou posse para o mandato de 2027 a 2029, em sessão do Conselho realizada na Vila. O vice é Fernando Bonavides. No discurso, o presidente cobrou um clube capaz de se sustentar sozinho. A Gazeta Esportiva também relata que Akaoui foi reeleito presidente do Conselho, por 127 votos a 49.",
+   "Dentro do elenco, o Terra diz que o Santos anunciou a renovação de Neymar até 31 de dezembro de 2027. Com o novo contrato, o camisa 10 disputa a Libertadores pelo clube no ano que vem. Já a Itatiaia traz o início do calendário: a estreia no Paulistão será contra o Guarani, em 10 de janeiro, às 16h, no Martins Pereira, em São José. A Vila ficará de fora porque o gramado será trocado. A pré-temporada, segundo a Itatiaia, será em Atibaia.",
+   "Por fim, um dado que anima quem acompanha a base. A Gazeta Esportiva lembra que sete jogadores formados no clube estrearam no profissional em 2026: Gustavinho, João Ananias, João Alencar, Davizinho, Rafael Gonzaga, Nadson Juan e Samuel Pierri. Entre eles, o que mais entrou em campo foi Gustavinho, com 36 partidas."
+  ],
+  "fontes": [
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-e-condenado-e-pode-sofrer-dois-novos-transfer-bans-em-casos-envolvendo-joaquim-e-chermont.html",
+    "assunto": "Condenação na Anresf ameaça com mais 2 bans"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/neymar-renova-com-o-santos-por-mais-uma-temporada-e-fica-ate-o-fim-de-2027,5f243c2ed6c47bc04cd78f27c7469ef85d2jltcd.html",
+    "assunto": "Neymar renova até o fim de 2027"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-define-palco-de-estreia-no-paulista-e-local-de-pre-temporada/",
+    "assunto": "Estreia no Paulistão será em São José"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "assunto": "Teixeira toma posse para 2027-2029"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-sete-jovens-da-base-estrearam-no-profissional-em-2026/",
+    "assunto": "Sete crias estrearam em 2026"
+   }
+  ],
+  "impressao": "39bbff82a224d3e5"
+ },
+ {
   "data": "2026-12-24",
   "tag": "Renovação de Arthur",
   "titulo": "Santos oficializa renovação do volante Arthur até dezembro de 2028",
