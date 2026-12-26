@@ -1,5 +1,50 @@
 [
  {
+  "data": "2026-12-26",
+  "tag": "Dívidas e reforços",
+  "titulo": "Santos precisa pagar mais de R$ 35 milhões para registrar reforços",
+  "paragrafos": [
+   "O assunto que domina o dia é o caixa. Segundo A Tribuna, o Santos terá de pagar mais de R$ 35 milhões para conseguir registrar contratações. A conta junta as punições da Fifa ligadas a Pedro Caixinha, os casos de Cuiabá e Coritiba e salários atrasados. Ou seja, o mercado esbarra numa questão financeira antes de qualquer anúncio.",
+   "Parte desse total vem das cobranças de Cuiabá e Coritiba, que, segundo o Lance, o clube perdeu por unanimidade na Anresf e que somam mais de R$ 19 milhões. Se não pagar em 10 dias úteis após a notificação, o Santos pode receber mais dois transfer bans, além dos quatro que já estão em vigor.",
+   "Mesmo nesse cenário, o elenco teve movimentação. A Itatiaia informa que o volante Arthur renovou até o fim de 2028, já que o vínculo anterior ia até dezembro. Ele fez 11 jogos desde que chegou e vai disputar a Libertadores. Já o Lance diz que a renovação de Coutinho por mais uma temporada está em fase avançada. O mesmo veículo afirma que Gabigol, que se reapresenta no Cruzeiro em 02/01, depende de uma compra que o Cruzeiro considera cara.",
+   "Na política do clube, a Gazeta Esportiva conta que Teixeira tomou posse para o mandato de 2027 a 2029, em sessão do Conselho na Vila, ao lado do vice Fernando Bonavides. No discurso, ele cobrou um clube que se sustente sozinho. Akaoui foi reeleito presidente do Conselho por 127 votos a 49.",
+   "E a bola vai rolar longe da Vila. De acordo com a Itatiaia, o gramado do estádio passará por troca, e por isso a estreia no Paulistão será em São José, contra o Guarani, em 10/01, às 16h, no Martins Pereira. A pré-temporada do time será em Atibaia."
+  ],
+  "fontes": [
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/santos-precisa-quitar-mais-de-r-35-milh-es-em-dividas-para-liberar-registro-de-reforcos-1.541462",
+    "assunto": "Dívidas de R$ 35 milhões travam reforços"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/com-trio-renovado-santos-avanca-por-coutinho-e-negocia-por-gabigol.html",
+    "assunto": "Coutinho perto de ficar mais um ano"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-e-condenado-e-pode-sofrer-dois-novos-transfer-bans-em-casos-envolvendo-joaquim-e-chermont.html",
+    "assunto": "Condenação na Anresf ameaça com mais 2 bans"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-anuncia-renovacao-de-arthur-saiba-detalhes/",
+    "assunto": "Arthur renova até o fim de 2028"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-define-palco-de-estreia-no-paulista-e-local-de-pre-temporada/",
+    "assunto": "Estreia no Paulistão será em São José"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/marcelo-teixeira-toma-posse-no-santos-e-akaoui-e-reeleito-presidente-do-conselho/",
+    "assunto": "Teixeira toma posse para 2027-2029"
+   }
+  ],
+  "impressao": "3c5a44f89830636b"
+ },
+ {
   "data": "2026-12-25",
   "tag": "Anresf e transfer ban",
   "titulo": "Santos perde na Anresf e corre risco de mais dois transfer bans",
