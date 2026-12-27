@@ -1,5 +1,44 @@
 [
  {
+  "data": "2026-12-27",
+  "tag": "Mercado e Copinha",
+  "titulo": "Neymar quer Ganso de volta à Vila em 2027, diz A Tribuna",
+  "paragrafos": [
+   "A novidade do mercado mexe com a memória da torcida. Segundo A Tribuna, o camisa 10 Neymar quer o meia Ganso de volta à Vila em 2027. Aos 37 anos, o jogador encerra o vínculo com o Fluminense e fica livre para assinar com outro clube a partir de 1º de janeiro, conforme a publicação.",
+   "Outras situações seguem em andamento. O Lance conta que a renovação de Coutinho por mais uma temporada está em fase avançada. Sobre Gabigol, que se reapresenta no Cruzeiro em 2 de janeiro, o mesmo Lance diz que tudo depende de uma compra vista como cara pelo clube. Já a Itatiaia informa que Arthur renovou até o fim de 2028, já que o contrato anterior ia até dezembro. Segundo a Itatiaia, o volante fez 11 jogos desde que chegou e vai disputar a Libertadores.",
+   "Na base, a Copinha se aproxima. De acordo com o Lance, o Sub-20 viaja em 2 de janeiro e estreia no dia 3, às 19h, diante da Olímpica de Itabaiana, em Araras. Os jogos seguintes são contra o Porto Vitória, em 6 de janeiro, e o União São João, em 9 de janeiro. O Lance diz ainda que Elder Campos assume o time e que Elano fala em formar jogadores e brigar pelo tetra.",
+   "Fora de campo, o Lance detalha as cobranças julgadas na Anresf. O Santos perdeu por unanimidade os casos de Cuiabá, ligado a Joaquim, e de Coritiba, ligado a JP Chermont, que somam mais de R$ 19 milhões. Se não pagar em 10 dias úteis após a notificação, o clube pode receber dois novos transfer bans, além dos quatro que já estão em vigor, segundo o Lance. O Portal Santista segue acompanhando cada passo."
+  ],
+  "fontes": [
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/ganso-de-volta-ao-santos-neymar-quer-retorno-do-meia-a-vila-belmiro-em-2027-1.541599",
+    "assunto": "Neymar quer Ganso de volta à Vila"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html",
+    "assunto": "Sub-20 viaja para a Copinha em 02/01"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/com-trio-renovado-santos-avanca-por-coutinho-e-negocia-por-gabigol.html",
+    "assunto": "Coutinho perto de ficar mais um ano"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-e-condenado-e-pode-sofrer-dois-novos-transfer-bans-em-casos-envolvendo-joaquim-e-chermont.html",
+    "assunto": "Condenação na Anresf ameaça com mais 2 bans"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/santos-anuncia-renovacao-de-arthur-saiba-detalhes/",
+    "assunto": "Arthur renova até o fim de 2028"
+   }
+  ],
+  "impressao": "7a8cc72d3a4b4b89"
+ },
+ {
   "data": "2026-12-26",
   "tag": "Dívidas e reforços",
   "titulo": "Santos precisa pagar mais de R$ 35 milhões para registrar reforços",
