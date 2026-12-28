@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-28",
+  "tag": "Gabigol e mercado",
+  "titulo": "Gabigol: Santos tenta novo empréstimo e topa pagar todo o salário, diz o Lance",
+  "paragrafos": [
+   "A semana é decisiva para Gabigol, segundo o Lance. O empréstimo termina em 31/12, e o Cruzeiro prefere vender o jogador. O Santos tenta um novo empréstimo e topa pagar todo o salário, informa o Lance. O mesmo veículo diz que uma oferta pelo zagueiro Jacy, do Coritiba, foi recusada.",
+   "Ainda de acordo com o Lance, Gabigol se reapresenta no Cruzeiro em 02/01, e o futuro dele depende de uma compra que o clube vê como cara. No mesmo texto, o Lance afirma que a renovação do meia Coutinho por mais uma temporada está em fase avançada.",
+   "Os reforços esbarram numa conta pesada. A Tribuna informa que, para registrar contratações, o Santos precisa pagar mais de R$ 35 milhões. Segundo a publicação, o valor reúne punições da Fifa ligadas a Pedro Caixinha, os casos de Cuiabá e Coritiba e salários atrasados.",
+   "Os casos de Cuiabá e Coritiba passaram pela Anresf. O Lance conta que o Santos perdeu por unanimidade as cobranças de Cuiabá, ligada a Joaquim, e de Coritiba, ligada a JP Chermont, que somam mais de R$ 19 milhões. Segundo o Lance, se não pagar em 10 dias úteis após a notificação, o clube pode receber mais dois transfer bans, além dos quatro em vigor.",
+   "Na base, o Sub-20 viaja para a Copinha em 02/01, segundo o Lance. A estreia é em 03/01, às 19h, contra a Olímpica de Itabaiana, em Araras. Depois o time encara o Porto Vitória, em 06/01, e o União São João, em 09/01, informa o Lance. Elder Campos assume a equipe, e Elano fala em formar jogadores e brigar pelo tetra, conforme o veículo."
+  ],
+  "fontes": [
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-tem-semana-decisiva-para-tentar-manter-gabigol.html",
+    "assunto": "Semana decisiva por Gabigol"
+   },
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/santos-precisa-quitar-mais-de-r-35-milh-es-em-dividas-para-liberar-registro-de-reforcos-1.541462",
+    "assunto": "Dívidas de R$ 35 milhões travam reforços"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html",
+    "assunto": "Sub-20 viaja para a Copinha em 02/01"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/com-trio-renovado-santos-avanca-por-coutinho-e-negocia-por-gabigol.html",
+    "assunto": "Coutinho perto de ficar mais um ano"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-e-condenado-e-pode-sofrer-dois-novos-transfer-bans-em-casos-envolvendo-joaquim-e-chermont.html",
+    "assunto": "Condenação na Anresf ameaça com mais 2 bans"
+   }
+  ],
+  "impressao": "2c342b378e09bb3f"
+ },
+ {
   "data": "2026-12-27",
   "tag": "Mercado e Copinha",
   "titulo": "Neymar quer Ganso de volta à Vila em 2027, diz A Tribuna",
