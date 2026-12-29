@@ -1,5 +1,50 @@
 [
  {
+  "data": "2026-12-29",
+  "tag": "Santos: dívidas e mercado",
+  "titulo": "Novorizontino cobra dívida do Santos, e Gabigol tem princípio de acordo com o Cruzeiro",
+  "paragrafos": [
+   "O Novorizontino cobra uma dívida do Santos, segundo o Lance. O clube do interior pede valores ligados a Luisão e Lucas Barbosa, numa ação de cerca de R$ 8 milhões aberta em 2025. Com os juros, a conta hoje é maior, informa o Lance. Os dois lados dizem querer um acordo.",
+   "No caso de Gabigol, a TMC informa que há um princípio de acordo com o Cruzeiro para mais um ano de empréstimo, com o Santos arcando com todo o salário. Ainda falta formalizar, e a TMC aponta versões diferentes sobre a existência de obrigação de compra.",
+   "Luisão também aparece no mercado. Segundo o Terra, o zagueiro de 23 anos deve ser emprestado à Ferroviária até o fim da Série B de 2027, e o Santos pagaria parte do salário. Falta o anúncio oficial. Já sobre reforços, A Tribuna diz que o clube precisa quitar mais de R$ 35 milhões para registrar contratações. A conta junta punições da Fifa ligadas a Pedro Caixinha, os casos de Cuiabá e Coritiba e salários atrasados.",
+   "Outro nome em pauta é o de Ganso. De acordo com A Tribuna, Neymar quer o meia de volta à Vila em 2027. Aos 37 anos, o jogador encerra o vínculo com o Fluminense e pode assinar com outro clube a partir de 01/01.",
+   "Na base, o Lance conta que o sub-20 viaja para a Copinha em 02/01. A estreia será em 03/01, às 19h, contra a Olímpica de Itabaiana, em Araras. Depois, o time enfrenta o Porto Vitória em 06/01 e o União São João em 09/01. Elder Campos assume a equipe, e Elano diz que a meta é formar atletas e brigar pelo tetra, segundo o Lance."
+  ],
+  "fontes": [
+   {
+    "nome": "TMC",
+    "url": "https://tmc.com.br/esporte/gabigol-santos-cruzeiro-extensao-emprestimo-2027/",
+    "assunto": "Gabigol perto de seguir emprestado"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/santos-mantem-divida-com-novorizontino-que-cobra-acordo-e-valores-atualizados.html",
+    "assunto": "Novorizontino cobra dívida do Santos"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-encaminha-saida-de-zagueiro-para-clube-paulista,a8dfbae8fca95d62a3a4313201f602dc4yjsa8qw.html",
+    "assunto": "Luisão a caminho da Ferroviária"
+   },
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/ganso-de-volta-ao-santos-neymar-quer-retorno-do-meia-a-vila-belmiro-em-2027-1.541599",
+    "assunto": "Neymar quer Ganso de volta à Vila"
+   },
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/santos-precisa-quitar-mais-de-r-35-milh-es-em-dividas-para-liberar-registro-de-reforcos-1.541462",
+    "assunto": "Dívidas de R$ 35 milhões travam reforços"
+   },
+   {
+    "nome": "Lance",
+    "url": "https://www.lance.com.br/santos/elano-detalha-planejamento-do-santos-para-a-copinha-e-preve-integracao-com-cuca.html",
+    "assunto": "Sub-20 viaja para a Copinha em 02/01"
+   }
+  ],
+  "impressao": "035eea8b466f7468"
+ },
+ {
   "data": "2026-12-28",
   "tag": "Gabigol e mercado",
   "titulo": "Gabigol: Santos tenta novo empréstimo e topa pagar todo o salário, diz o Lance",
