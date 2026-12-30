@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-30",
+  "tag": "Diógenes e mercado",
+  "titulo": "Goleiro Diógenes segue desaparecido em Búzios após acidente de lancha",
+  "paragrafos": [
+   "A notícia mais dura do dia envolve o goleiro Diógenes. Segundo a ESPN, ele está desaparecido em Búzios, onde passava as férias, depois de um acidente de lancha na tarde de 29/12. A ESPN informa que as buscas continuam. A emissora também relata que a mãe, o filho de 11 meses e a babá da família morreram. Fica o respeito à família neste momento tão difícil.",
+   "No mercado, o caso Gabigol deu um passo adiante. De acordo com a Gazeta Esportiva, os clubes já se entenderam e só falta assinar. A Gazeta Esportiva diz que o Santos pagaria todo o salário em mais um ano de empréstimo. Ainda segundo a Gazeta Esportiva, continua em discussão a compra obrigatória, no valor de 5 milhões de euros, caso ele jogue 60% das partidas.",
+   "Já a situação de Ganso está longe de ser resolvida. Segundo o Terra, o Santos dá prioridade às renovações, e o meia, que está livre do Fluminense, teria de baixar o valor que pede. O Terra acrescenta que Neymar apoia a volta do jogador.",
+   "Outra saída ganhou contornos. Ainda conforme o Terra, o zagueiro Luisão, de 23 anos, deve ser emprestado à Ferroviária até o fim da Série B de 2027, e o Santos arcaria com parte do salário. O Terra ressalta que falta o anúncio oficial.",
+   "Por trás dessas movimentações, há a questão financeira. A Tribuna informa que, para registrar contratações, o Santos precisa quitar mais de R$ 35 milhões. Segundo A Tribuna, a conta reúne punições da Fifa ligadas a Pedro Caixinha, os casos de Cuiabá e Coritiba e salários atrasados. É esse conjunto de pendências que, de acordo com o jornal, trava a chegada de reforços."
+  ],
+  "fontes": [
+   {
+    "nome": "ESPN",
+    "url": "https://www.espn.com.br/futebol/santos/artigo/_/id/17686551/diogenes-desaparecido-o-que-se-sabe-sobre-acidente-que-envolveu-goleiro-santos-tres-vitimas-fatais-buzios",
+    "assunto": "Goleiro Diógenes está desaparecido em Búzios"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/futebol/mercado/siga-as-novidades-do-mercado-da-bola-desta-terca-feira-29-de-dezembro/",
+    "assunto": "Gabigol: clubes acertam, falta assinar"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/saiba-o-que-ainda-afasta-paulo-henrique-ganso-do-acerto-com-o-santos,04d690439229bfbc8041d3d9f0d8c565oo1em4os.html",
+    "assunto": "Acerto com Ganso ainda não está perto"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-encaminha-saida-de-zagueiro-para-clube-paulista,a8dfbae8fca95d62a3a4313201f602dc4yjsa8qw.html",
+    "assunto": "Luisão a caminho da Ferroviária"
+   },
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/santos-precisa-quitar-mais-de-r-35-milh-es-em-dividas-para-liberar-registro-de-reforcos-1.541462",
+    "assunto": "Dívidas de R$ 35 milhões travam reforços"
+   }
+  ],
+  "impressao": "06371728d8adea5f"
+ },
+ {
   "data": "2026-12-29",
   "tag": "Santos: dívidas e mercado",
   "titulo": "Novorizontino cobra dívida do Santos, e Gabigol tem princípio de acordo com o Cruzeiro",
