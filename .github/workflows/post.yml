@@ -1,12 +1,14 @@
 # Posts do dia: das 9h em diante (horário de Brasília), sem limite, sempre que o Gol do Peixe tiver notícia nova.
-# Post extra: quando o Gol do Peixe registra contratação ou renovação OFICIAL. Por isso o robô confere a cada 2 horas;
+# Post extra: quando o Gol do Peixe registra contratação ou renovação OFICIAL. Por isso o robô confere várias vezes por hora;
 # sem novidade ele não chama a API e não publica nada.
 # Lê as notícias já conferidas do site-fonte, pede o texto à API da Anthropic e publica. Ver tools/post.py.
 # Precisa do segredo ANTHROPIC_API_KEY (Settings › Secrets and variables › Actions). Sem ele, só atualiza a agenda.
 name: Post do dia
 on:
   schedule:
-    - cron: "40 */2 * * *"
+    # O GitHub pula boa parte dos horários (em 31/12/2026 não rodou das 6h50 às 14h44). Por isso, três tentativas por hora das 9h às 23h de Brasília.
+    - cron: "13,33,53 12-23 * * *"
+    - cron: "13,33,53 0-2 * * *"
   workflow_dispatch:
 permissions:
   contents: write
