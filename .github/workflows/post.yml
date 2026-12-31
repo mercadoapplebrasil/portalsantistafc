@@ -1,4 +1,4 @@
-# Post do dia: uma vez por dia, das 9h em diante (horário de Brasília), depois da atualização do Gol do Peixe.
+# Posts do dia: das 9h em diante (horário de Brasília), sem limite, sempre que o Gol do Peixe tiver notícia nova.
 # Post extra: quando o Gol do Peixe registra contratação ou renovação OFICIAL. Por isso o robô confere a cada 2 horas;
 # sem novidade ele não chama a API e não publica nada.
 # Lê as notícias já conferidas do site-fonte, pede o texto à API da Anthropic e publica. Ver tools/post.py.
@@ -25,10 +25,10 @@ jobs:
         run: python3 tools/post.py
       - name: publica se mudou
         run: |
-          if git diff --quiet; then echo "nada mudou"; exit 0; fi
+          git add index.html posts.json tools
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html posts.json
           git commit -m "Post $(TZ=America/Sao_Paulo date '+%d/%m %Hh%M')"
           git pull --rebase -q
           git push

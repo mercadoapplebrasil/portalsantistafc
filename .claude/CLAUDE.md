@@ -1,6 +1,6 @@
 # Portal Santista (portalsantistafc.com.br)
 
-Blog do Santos com um post por dia, escrito por IA. BETA. Site estático no GitHub Pages, branch `main`, pasta raiz. Detalhes: `README.md`.
+Blog do Santos com posts diários, sem limite por dia, escrito por IA. BETA. Site estático no GitHub Pages, branch `main`, pasta raiz. Detalhes: `README.md`.
 
 ## Aqui
 - Beta: fora do Google (`robots.txt` e `noindex`). Não tirar as travas nem apontar outro site para cá sem ordem do Vila.

@@ -1,6 +1,6 @@
 # portalsantistafc.com.br (beta)
 
-Blog com um post por dia, escrito por IA a partir de notícias já conferidas. Site estático no GitHub Pages (branch main, raiz).
+Blog com posts diários, sem limite por dia, escrito por IA a partir de notícias já conferidas. Site estático no GitHub Pages (branch main, raiz).
 
 - `index.html`: a página. O robô só troca o que fica entre os marcadores DATA, POST, AGENDA e ARQUIVO.
 - `posts.json`: todos os posts, do mais novo para o mais antigo.
@@ -12,6 +12,6 @@ Enquanto for beta, fica fora do Google (robots.txt e meta noindex).
 ## Post extra (22/12/2026, pedido do Lucas)
 - Quando o Gol do Peixe registra uma contratação ou renovação OFICIAL (lista "Renovações e reforços", bloco AUTO:GESTAO de lá), o robô escreve um post extra só sobre o anúncio, além do post do dia. Um post por anúncio.
 - O robô confere a cada 2 horas (`.github/workflows/post.yml`). Sem novidade, não chama a API nem publica.
-- O post do dia continua um por dia e só sai das 9h em diante (Brasília).
+- Posts do dia sem limite (pedido do Lucas, 31/12/2026), das 9h em diante (Brasília): havendo notícia ainda não avaliada, o modelo decide quantos saem. O primeiro do dia é obrigatório; depois, só com fato novo. `tools/avaliadas.json` guarda o que ele já avaliou.
 - `tools/config.json` › `extras_desde`: anúncios anteriores a essa data não ganham post extra.
 - No `posts.json`, o post extra leva `"extra": true` e `"oficial": "<nome>|<tipo>|<data>"`. Apagar essa linha faz o robô escrever de novo.
