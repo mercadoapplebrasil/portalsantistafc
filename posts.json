@@ -1,5 +1,33 @@
 [
  {
+  "data": "2026-12-31",
+  "tag": "Morte de Diógenes",
+  "titulo": "Goleiro Diógenes morre aos 25 anos, e Santos vai manter salários até o fim do contrato",
+  "paragrafos": [
+   "O Santos e o seu torcedor encerram o ano com uma notícia muito triste. Segundo o Terra, o goleiro Diógenes morreu aos 25 anos. O veículo informa que o corpo foi encontrado em Búzios, um dia após o acidente de lancha.",
+   "A despedida acontecerá em Santos. De acordo com o Terra, o velório será nesta sexta (01/01) e terá acesso restrito, apenas para família e amigos próximos. É um momento de intimidade e de luto, e cabe a todos respeitar o espaço de quem está mais perto do goleiro.",
+   "O clube também já definiu como vai agir em relação ao contrato. O Terra informa que o Santos vai manter os salários de Diógenes até o fim do vínculo, em dezembro de 2028. Segundo o mesmo veículo, além desses valores, o clube pagará o seguro de vida do goleiro.",
+   "Por enquanto, essas são as informações divulgadas pelo Terra sobre o caso: a morte aos 25 anos, o local onde o corpo foi encontrado, a cerimônia reservada em Santos e a decisão do clube de honrar o contrato e o seguro. Qualquer novidade será acompanhada aqui no Portal Santista, com cuidado e respeito à família.",
+   "Neste momento, o torcedor santista se une em solidariedade à família, aos amigos e aos companheiros de Diógenes."
+  ],
+  "fontes": [
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/noticias/velorio-de-diogenes-filho-e-mae-sera-nesta-sexta-feira-em-santos,b06100d5d795e4e6b2f52880838125edird5774k.html",
+    "assunto": "Goleiro Diógenes morre aos 25 anos"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-vai-arcar-com-salarios-de-diogenes-ate-o-fim-do-contrato,b0f4c675dbe66f4720847388548df2abhz7xr9l9.html",
+    "assunto": "Santos vai manter salários de Diógenes"
+   }
+  ],
+  "itens": [
+   "df5d2b562df6",
+   "cbdec30aeec9"
+  ]
+ },
+ {
   "data": "2026-12-30",
   "tag": "Diógenes e mercado",
   "titulo": "Goleiro Diógenes segue desaparecido em Búzios após acidente de lancha",
