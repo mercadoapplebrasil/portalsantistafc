@@ -209,4 +209,6 @@ function fala(){if(i>=fila.length){fim();return}var el=fila[i],u=new SpeechSynth
 bt.addEventListener('click',function(){try{if(estado==='parado'){if(S.speaking||S.pending)S.cancel();fila=partes();i=0;tocou=false;estado='lendo';fala();vigia()}else if(estado==='lendo'){estado='pausado';S.cancel()}else{estado='lendo';fala()}}catch(e){fim();aviso(true)}rot()});
 bv.addEventListener('click',function(){vi=(vi+1)%vels.length;bv.textContent=String(vels[vi]).replace('.',',')+'x';if(estado==='lendo'){S.cancel();setTimeout(function(){if(estado==='lendo')fala()},80)}});
 addEventListener('pagehide',function(){try{S.cancel()}catch(e){}});try{S.getVoices()}catch(e){}})();</script>
+<script>/* Contagem de visitas: Cloudflare Web Analytics, sem cookie; só no domínio */
+(function(){try{if(location.hostname.replace(/^www\./,"")!=="portalsantistafc.com.br")return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",JSON.stringify({token:"6366aa5e222141dcb088917acba12e81"}));document.head.appendChild(s)}catch(e){}})();</script>
 </body></html>
