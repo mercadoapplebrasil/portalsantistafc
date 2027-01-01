@@ -7,7 +7,6 @@ name: Post do dia
 on:
   schedule:
     # O GitHub pula boa parte dos horários (em 31/12/2026 não rodou das 6h50 às 14h44). Por isso, três tentativas por hora das 9h às 23h de Brasília.
-    # Quem garante a hora é a tarefa diária "Gol do Peixe: atualizar site" (8h07), que aciona este robô quando termina. Os horários abaixo são reserva.
     - cron: "13,33,53 12-23 * * *"
     - cron: "13,33,53 0-2 * * *"
   workflow_dispatch:
