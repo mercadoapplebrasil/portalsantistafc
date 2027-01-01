@@ -1,5 +1,55 @@
 [
  {
+  "data": "2027-01-01",
+  "tag": "Velório de Diógenes",
+  "titulo": "Velório de Diógenes é nesta sexta, em Santos, só para família e amigos",
+  "paragrafos": [
+   "O velório do goleiro Diógenes acontece nesta sexta, informa a Band. A cerimônia será das 10h às 14h, no Memorial Necrópole Ecumênica, em Santos. Segundo a emissora, o acesso será restrito a familiares e amigos, a pedido da própria família.",
+   "Sobre a situação no clube, o Terra informa que o Santos vai manter o pagamento dos salários de Diógenes até o fim do contrato, em dezembro de 2028. O veículo conta que o clube também vai arcar com o seguro de vida do goleiro. Fica o respeito à família e aos amigos neste momento de despedida."
+  ],
+  "fontes": [
+   {
+    "nome": "Band",
+    "url": "https://www.band.com.br/esportes/futebol/velorio-de-diogenes-goleiro-do-santos-sera-restrito-a-familiares-e-amigos",
+    "assunto": "Velório de Diógenes é nesta sexta"
+   },
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-vai-arcar-com-salarios-de-diogenes-ate-o-fim-do-contrato,b0f4c675dbe66f4720847388548df2abhz7xr9l9.html",
+    "assunto": "Santos vai manter salários de Diógenes"
+   }
+  ],
+  "itens": [
+   "186dc904af97",
+   "cbdec30aeec9"
+  ]
+ },
+ {
+  "data": "2027-01-01",
+  "tag": "Balanço 2026 e Copinha",
+  "titulo": "Santos fecha 2026 com melhor aproveitamento desde 2019 e sub-20 goleia em jogo-treino",
+  "paragrafos": [
+   "Dentro de campo, o Santos encerrou 2026 com o melhor índice em alguns anos, informa o Terra. Foram 25 vitórias, 22 empates e 18 derrotas em 65 jogos, o que dá 49,7% de aproveitamento. Segundo o veículo, é a melhor marca desde 2019, o ano de Sampaoli.",
+   "Já na base, a atenção está na Copinha. A Gazeta Esportiva conta que o sub-20 venceu a Portuguesa Santista por 4x0 em um jogo-treino realizado no CT, como parte da preparação para o torneio. Ainda de acordo com a Gazeta Esportiva, os Meninos da Vila estreiam no domingo (03/01), em Araras."
+  ],
+  "fontes": [
+   {
+    "nome": "Terra",
+    "url": "https://www.terra.com.br/esportes/santos/santos-fecha-2026-com-melhor-indice-desde-sampaoli,c14bbc868003bdc602146e5dba312860itwo38vn.html",
+    "assunto": "2026 fecha com o melhor índice desde 2019"
+   },
+   {
+    "nome": "Gazeta Esportiva",
+    "url": "https://www.gazetaesportiva.com/times/santos/santos-vence-jogo-treino-contra-a-portuguesa-santista-visando-a-copinha/",
+    "assunto": "Sub-20 faz 4x0 em jogo-treino"
+   }
+  ],
+  "itens": [
+   "f44f773ae66e",
+   "c4d937825094"
+  ]
+ },
+ {
   "data": "2026-12-31",
   "tag": "Morte de Diógenes",
   "titulo": "Goleiro Diógenes morre aos 25 anos, e Santos vai manter salários até o fim do contrato",
