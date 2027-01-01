@@ -15,7 +15,7 @@ O que faz, em ordem:
 POST EXTRA (só tipo "goldopeixe", com "extras_desde" no config.json): quando o Gol do Peixe registra uma contratação ou
 renovação OFICIAL (lista AUTO:GESTAO de lá), sai um post extra só sobre o anúncio, além do post do dia. Um por anúncio,
 um por rodada. O post extra leva "extra": true e "oficial": "<nome>|<tipo>|<data>" no posts.json, para não repetir.
-Os posts do dia só saem das 9h em diante (horário de Brasília).
+Os posts do dia só saem das 8h em diante (horário de Brasília).
 
 Os links de fonte nunca vêm do modelo: ele só diz quais notícias da lista usou, e o link é o da lista.
 Uso: python3 tools/post.py            (rotina do dia)
@@ -447,12 +447,12 @@ def main():
         pend = [g for g in gestao if g["data"] >= CFG["extras_desde"] and chave_oficial(g) not in feitos]
         print(f"anúncios oficiais na fonte: {len(gestao)}; sem post extra: {len(pend)}")
 
-    # 1) posts do dia: das 9h em diante, sem limite, sempre que houver notícia ainda não avaliada
+    # 1) posts do dia: das 8h em diante, sem limite, sempre que houver notícia ainda não avaliada
     motivo = None
     if not itens:
         motivo = "a fonte não tem notícia nova na janela"
-    elif HORA < 9 and not os.environ.get("FORCAR"):
-        motivo = "ainda não são 9h em Brasília"
+    elif HORA < 8 and not os.environ.get("FORCAR"):
+        motivo = "ainda não são 8h em Brasília"
     elif all(digital(it) in avaliadas for it in itens) and not os.environ.get("FORCAR"):
         motivo = "o robô já avaliou todas as notícias da fonte"
     if motivo:

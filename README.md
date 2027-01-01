@@ -11,7 +11,7 @@ Enquanto for beta, fica fora do Google (robots.txt e meta noindex).
 
 ## Post extra (22/12/2026, pedido do Lucas)
 - Quando o Gol do Peixe registra uma contratação ou renovação OFICIAL (lista "Renovações e reforços", bloco AUTO:GESTAO de lá), o robô escreve um post extra só sobre o anúncio, além do post do dia. Um post por anúncio.
-- O robô tenta três vezes por hora, das 9h às 23h de Brasília, porque o GitHub pula horários (`.github/workflows/post.yml`). Sem novidade, não chama a API nem publica.
-- Posts do dia sem limite (pedido do Lucas, 31/12/2026), das 9h em diante (Brasília): havendo notícia ainda não avaliada, o modelo decide quantos saem. O primeiro do dia é obrigatório; depois, só com fato novo. `tools/avaliadas.json` guarda o que ele já avaliou.
+- O robô tenta três vezes por hora, das 9h às 23h de Brasília, porque o GitHub pula horários. Desde 01/01/2027 a tarefa diária "Gol do Peixe: atualizar site" (8h07) também o aciona quando termina (`.github/workflows/post.yml`). Sem novidade, não chama a API nem publica.
+- Posts do dia sem limite (pedido do Lucas, 31/12/2026), das 8h em diante (Brasília): havendo notícia ainda não avaliada, o modelo decide quantos saem. O primeiro do dia é obrigatório; depois, só com fato novo. `tools/avaliadas.json` guarda o que ele já avaliou.
 - `tools/config.json` › `extras_desde`: anúncios anteriores a essa data não ganham post extra.
 - No `posts.json`, o post extra leva `"extra": true` e `"oficial": "<nome>|<tipo>|<data>"`. Apagar essa linha faz o robô escrever de novo.
