@@ -1,5 +1,51 @@
 [
  {
+  "data": "2027-01-02",
+  "tag": "Despedida de Diógenes",
+  "titulo": "Diógenes é velado em cerimônia privada e será homenageado no projeto Ídolos Eternos",
+  "paragrafos": [
+   "O Santos se despediu do goleiro Diógenes em uma cerimônia privada, em Santos, informa a Itatiaia. Segundo o veículo, estiveram presentes Neymar, Brazão e outros jogadores do elenco. Foi uma despedida reservada, com a presença de companheiros de time.",
+   "A Itatiaia conta ainda que Diógenes passa a integrar o projeto Ídolos Eternos. Por meio dele, o goleiro será homenageado.",
+   "Na mesma reportagem, o veículo diz que o presidente Marcelo Teixeira reafirmou que o contrato, que vai até 2028, será cumprido. A informação aparece junto da notícia sobre a homenagem ao goleiro."
+  ],
+  "fontes": [
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/com-presenca-de-familiares-neymar-e-outros-companheiros-diogenes-e-velado-em-santos/",
+    "assunto": "Diógenes é velado em Santos"
+   },
+   {
+    "nome": "Itatiaia",
+    "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/santos/presidente-do-santos-reafirma-apoio-a-familia-de-diogenes-e-assume-novo-compromisso/",
+    "assunto": "Diógenes entra nos Ídolos Eternos"
+   }
+  ],
+  "itens": [
+   "06fa6716f55c",
+   "78cddf07f47a"
+  ]
+ },
+ {
+  "data": "2027-01-02",
+  "tag": "Santos na Copinha",
+  "titulo": "Sub-20 do Santos estreia na Copinha contra o Itabaiana-SE, em Araras",
+  "paragrafos": [
+   "Começa a Copinha para o Santos. Segundo A Tribuna, o time sub-20 estreia neste domingo contra o Itabaiana-SE. O jogo está marcado para as 19h do dia 3 de janeiro, em Araras, e é o primeiro compromisso dos meninos na competição.",
+   "A Tribuna informa também que jovens da base podem depois ser integrados ao elenco de Cuca. Ou seja, o torneio interessa não só a quem acompanha as categorias de base.",
+   "Para o torcedor, é um bom motivo para ver a estreia com atenção e conhecer os garotos que podem aparecer mais perto do time principal."
+  ],
+  "fontes": [
+   {
+    "nome": "A Tribuna",
+    "url": "https://www.atribuna.com.br/esportes/santos-fc/santos-define-elenco-para-a-copinha-2027-e-pode-promover-jovens-ao-profissional-1.542042",
+    "assunto": "Meninos estreiam na Copinha domingo"
+   }
+  ],
+  "itens": [
+   "b2e4a7467575"
+  ]
+ },
+ {
   "data": "2027-01-01",
   "tag": "Velório de Diógenes",
   "titulo": "Velório de Diógenes é nesta sexta, em Santos, só para família e amigos",
